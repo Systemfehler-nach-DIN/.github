@@ -1,66 +1,192 @@
-# SYSTEMFEHLER_nach_DIN 🤖⚠️
+<div align="center">
 
-### KI bauen. Politik beobachten. Zukunft ausprobieren. Und wenn etwas schiefgeht, war es vermutlich nach DIN.
+# SYSTEMFEHLER_nach_DIN
 
-Willkommen bei **SYSTEMFEHLER_nach_DIN** – unserer offenen Werkstatt für **Künstliche Intelligenz, neue Technologien, Automatisierung und experimentelle Software**.
+### Open Source für KI, Automatisierung und experimentelle Technologie.
 
-Hier veröffentlichen wir ausgewählte Projekte aus dem SYSTEMFEHLER_nach_DIN-Universum als **Open Source**. Manche entstehen aus Videos und Recherchen, andere einfach aus der Frage: *„Warum gibt es das eigentlich noch nicht?“*
+**Wir analysieren neue Technologien nicht nur – wir bauen mit ihnen.**
 
-## 🧪 Was hier entsteht
+Öffentliche Softwareprojekte aus dem SYSTEMFEHLER_nach_DIN-Universum: transparent, reproduzierbar und frei zugänglich.
 
-- 🤖 **KI-Projekte & Agenten** – praktische Experimente mit modernen KI-Systemen
-- 🛠️ **Tools & Automatisierung** – Software, die Arbeit abnimmt statt neue Formulare zu erzeugen
-- 🔬 **Prototypen & Experimente** – Ideen werden ausprobiert, nicht nur in PowerPoint beschrieben
-- 🌐 **Open-Source-Infrastruktur** – wiederverwendbare Komponenten für eigene Projekte
-- 📺 **Projekte aus unseren Videos** – vom Beitrag zum nachvollziehbaren Quellcode
-- 🚀 **Zukunftstechnologien** – Dinge, die heute experimentell sind und morgen vielleicht selbstverständlich
+[![Open Source](https://img.shields.io/badge/Open%20Source-100%25-30BCED?style=for-the-badge)](https://github.com/Systemfehler-nach-DIN)
+[![AI](https://img.shields.io/badge/Focus-Artificial%20Intelligence-FF4F9A?style=for-the-badge)](https://github.com/Systemfehler-nach-DIN)
+[![Build in Public](https://img.shields.io/badge/Build-In%20Public-FFD43B?style=for-the-badge)](https://github.com/Systemfehler-nach-DIN)
 
-## 🔓 Warum Open Source?
+[Projekte](https://github.com/orgs/Systemfehler-nach-DIN/repositories) · [Website](https://systemfehler_nach_din.delqhi.com) · [Erstes Open-Source-Projekt](https://github.com/Systemfehler-nach-DIN/Systemfehler_nach_DIN-Website)
 
-Wir wollen neue Technologie nicht nur kommentieren, sondern **verstehen, bauen und öffentlich nachvollziehbar machen**.
-
-Deshalb sollen ausgewählte Entwicklungen hier offen entstehen. Du kannst den Code lesen, Projekte ausprobieren, Repositories forken, Issues melden, Ideen diskutieren und – wenn du möchtest – selbst etwas beitragen.
-
-> **Nicht nur über die Zukunft reden. `git commit` und ausprobieren.**
-
-## 🏗️ Status der Werkstatt
-
-```text
-[ OK ] Neugier geladen
-[ OK ] Open Source aktiviert
-[ OK ] KI gestartet
-[WARN] Bürokratie erkannt
-[ .... ] Zukunft wird gebaut
-```
-
-Nicht jedes Repository ist ein fertiges Produkt. Einige Projekte sind bewusst **Experimente, frühe Prototypen oder Work in Progress**. Der Entwicklungsstand steht jeweils im Repository.
-
-## 🎬 SYSTEMFEHLER_nach_DIN
-
-SYSTEMFEHLER_nach_DIN verbindet **KI, Technologie, deutsche Politik, Digitalisierung, eigene Entwicklungen und Satire**.
-
-Wir wollen komplizierte technische Entwicklungen verständlich machen, politische und gesellschaftliche Auswirkungen diskutieren – und gleichzeitig selbst ausprobieren, was mit neuer Technologie möglich ist.
-
-**Wir nehmen Politik nicht zu ernst. Nur die Zukunft.**
-
-## 🤝 Mitmachen
-
-Open Source funktioniert besser, wenn Menschen nicht nur zuschauen.
-
-Wenn dich ein Projekt interessiert:
-
-1. Repository ansehen und README lesen
-2. Projekt ausprobieren
-3. Issue bei Fehlern oder Ideen eröffnen
-4. Repository forken
-5. Verbesserungen als Pull Request vorschlagen
-
-Konstruktive Kritik ist ausdrücklich willkommen. Persönliche Angriffe, Spam und absichtliches Stören nicht.
+</div>
 
 ---
 
-### ⚠️ SYSTEMSTATUS
+## Engineering statt Buzzwords
 
-**SYSTEMFEHLER_nach_DIN** · KI · Open Source · Technologie · Experimente · Zukunft
+**SYSTEMFEHLER_nach_DIN** ist ein deutschsprachiges Medien- und Open-Source-Projekt an der Schnittstelle von **Künstlicher Intelligenz, Softwareentwicklung, Automatisierung, Digitalisierung und gesellschaftlichem Wandel**.
 
-*Satire kann Spuren von Realität enthalten.*
+Unsere öffentlichen Repositories sind der technische Teil davon.
+
+Was in Videos, Artikeln oder Experimenten entsteht, soll – soweit sinnvoll – nicht hinter verschlossenen Türen verschwinden. Wir veröffentlichen Quellcode, Prototypen, Infrastruktur und technische Experimente, damit andere sie **prüfen, verstehen, ausführen, verändern und weiterentwickeln** können.
+
+```text
+Research  →  Prototype  →  Build  →  Test  →  Open Source  →  Improve
+```
+
+Keine Sammlung künstlicher Demo-Repositories. Kein GitHub-Profil als Dekoration. Ziel sind **reale, nachvollziehbare Projekte mit offenem Quellcode**.
+
+---
+
+## Was wir entwickeln
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### AI Engineering
+
+Agentische Systeme, LLM-Workflows, intelligente Automatisierung, Experimente mit neuen Modellen und praktische Anwendungen moderner KI.
+
+</td>
+<td width="50%" valign="top">
+
+### Developer Tools
+
+Werkzeuge, Integrationen und Infrastruktur, die Entwicklungs- und Automatisierungsprozesse vereinfachen oder neue Workflows ermöglichen.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### Automation
+
+Orchestrierung, Publishing-Pipelines, API-Integrationen und Systeme, die wiederkehrende Arbeit zuverlässig automatisieren.
+
+</td>
+<td width="50%" valign="top">
+
+### Experiments
+
+Frühe Prototypen und technische Untersuchungen zu Ideen, bei denen zunächst wichtiger ist herauszufinden, **ob und wie sie funktionieren**.
+
+</td>
+</tr>
+</table>
+
+---
+
+## Public Projects
+
+### `01` · SYSTEMFEHLER_nach_DIN Website
+
+[![Repository](https://img.shields.io/badge/Repository-Systemfehler__nach__DIN--Website-181717?style=flat-square&logo=github)](https://github.com/Systemfehler-nach-DIN/Systemfehler_nach_DIN-Website)
+[![License](https://img.shields.io/badge/License-MIT-2EA44F?style=flat-square)](https://github.com/Systemfehler-nach-DIN/Systemfehler_nach_DIN-Website/blob/main/LICENSE)
+
+Die öffentliche Plattform des Projekts und gleichzeitig die Grundlage für einen automatisierbaren Content-Workflow.
+
+**Schwerpunkte:**
+
+- schnelle statische Webarchitektur
+- datengetriebener Content-Feed
+- Cloudflare-Deployment
+- Kestra-basierte Publishing-Automatisierung
+- Verbindung von Website, Social Content und öffentlichen Entwicklungsprojekten
+
+→ **[Repository öffnen](https://github.com/Systemfehler-nach-DIN/Systemfehler_nach_DIN-Website)**
+
+Weitere Projekte folgen, sobald sie einen Stand erreicht haben, bei dem eine öffentliche Veröffentlichung technisch sinnvoll ist.
+
+---
+
+## Open-Source-Prinzipien
+
+Wir veröffentlichen nicht nur fertige Screenshots. Ein öffentliches technisches Projekt sollte nachvollziehbar sein.
+
+| Prinzip | Bedeutung |
+| --- | --- |
+| **Open by default** | Geeignete Eigenentwicklungen sollen öffentlich zugänglich sein. |
+| **Reproducible** | Projekte sollen lokal nachvollziehbar und möglichst einfach ausführbar sein. |
+| **Documented** | Architektur, Installation und relevante Entscheidungen gehören dokumentiert. |
+| **Inspectable** | Nutzer sollen verstehen können, was Software tatsächlich macht. |
+| **Composable** | Komponenten sollen möglichst auch außerhalb des ursprünglichen Projekts nutzbar sein. |
+| **Honest status** | Experiment, Alpha und Production sind unterschiedliche Dinge und werden auch so bezeichnet. |
+
+---
+
+## Von Content zu Code
+
+SYSTEMFEHLER_nach_DIN verbindet Medien und Engineering.
+
+```mermaid
+flowchart LR
+    A[Neue Technologie] --> B[Recherche & Analyse]
+    B --> C[Video / Artikel]
+    B --> D[Experiment]
+    D --> E[Softwareprojekt]
+    E --> F[GitHub]
+    F --> G[Community]
+    G --> E
+```
+
+Ein Thema kann als Analyse beginnen und später zu einem Experiment oder eigenständigen Open-Source-Projekt werden. Umgekehrt können Erfahrungen aus der Entwicklung wieder Grundlage für neue Inhalte sein.
+
+Damit entsteht kein reiner News-Kanal, sondern ein Kreislauf aus **Recherche → Entwicklung → Veröffentlichung → Feedback → Verbesserung**.
+
+---
+
+## Für Entwickler
+
+Du kannst unsere öffentlichen Projekte:
+
+- klonen und lokal untersuchen,
+- forken und für eigene Anforderungen anpassen,
+- Issues für reproduzierbare Fehler eröffnen,
+- technische Verbesserungsvorschläge diskutieren,
+- Pull Requests einreichen,
+- gemäß der jeweiligen Repository-Lizenz weiterverwenden.
+
+Bitte prüfe vor Änderungen immer die README, Lizenz und gegebenenfalls vorhandene Contribution-Guidelines des jeweiligen Repositories.
+
+---
+
+## Projektstatus
+
+```text
+SYSTEMFEHLER_nach_DIN / PUBLIC ENGINEERING
+
+OPEN SOURCE      ████████████████████  ONLINE
+AI EXPERIMENTS   ███████████████████░  ACTIVE
+AUTOMATION       ███████████████░░░░░  BUILDING
+DOCUMENTATION    ████████████████░░░░  CONTINUOUS
+BUREAUCRACY      ████████████████████  UNFORTUNATELY ONLINE
+```
+
+Der letzte Balken ist kein technischer KPI.
+
+---
+
+## Mitmachen
+
+Gute Open-Source-Projekte werden besser durch Menschen, die Fehler finden, andere Anforderungen haben oder eine Idee weiterdenken.
+
+**Issues und Pull Requests sind willkommen**, sofern sie zum jeweiligen Projekt passen und nachvollziehbar beschrieben sind.
+
+Für größere Änderungen empfiehlt sich zuerst ein Issue oder eine Diskussion, bevor umfangreiche Implementierungsarbeit beginnt.
+
+---
+
+## Lizenzierung
+
+Jedes Repository enthält seine eigene Lizenz und ist hinsichtlich Nutzung, Veränderung und Weitergabe separat maßgeblich.
+
+Unser erstes öffentliches Projekt, die **SYSTEMFEHLER_nach_DIN Website**, wird unter der **MIT License** veröffentlicht.
+
+---
+
+<div align="center">
+
+### Build. Test. Publish. Repeat.
+
+**KI · Open Source · Automatisierung · Software · Experimente · Zukunft**
+
+<sub>Und wenn der Fortschritt bei 12 % hängen bleibt, war vermutlich noch ein Formular erforderlich.</sub>
+
+</div>
